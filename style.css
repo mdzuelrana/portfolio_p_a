@@ -1,0 +1,60 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.navbg{
+    background-color:#1d1160
+}
+.man{
+    background-color:#33006F
+}
+
+.logo{
+    max-width: 60px;
+}
+
+@media  only screen and (min-width:768px) {
+
+    .myimg{
+        width: 300px;
+        height: 400px;
+
+    }
+}
+@media  only screen and (max-width:768px) {
+
+    .myimg{
+        width: 200px;
+        height: 300px;
+
+    }
+}
+
+@media  only screen and (min-width:768px) {
+
+    .icon{
+        width: 20px;
+        height: 20px;
+
+    }
+}
+@media  only screen and (max-width:768px) {
+
+    .icon{
+        width: 15px;
+        height: 15px;
+
+    }
+}
+.fnt{
+    font-size:xx-small;
+}
+.bgc{
+    background-color: #33006F;
+}
+.txt{
+    width: 300px;
+}
+.ptxt{
+    color:rgb(223, 22, 22);
+}
